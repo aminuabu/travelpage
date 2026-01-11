@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  letter-spacing: -0.5px;
+}
+.main-container {
+  width: 100%;
+  height: 100vh;
+  background: url("./image\ for\ background\ project\ 2.webp");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.header-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-header-container {
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  height: auto;
+  column-gap: 0.5rem;
+  padding: 1.5rem 1.5rem;
+}
+
+.logo-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 100rem;
+}
+.logo-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 100rem;
+}
+.name-container {
+  width: fit-content;
+  height: auto;
+  font-size: clamp(1rem, 1vw + 1rem, 1rem);
+  color: hsla(170, 50%, 50%, 0.7);
+}
+
+.amin {
+  width: fit-content;
+  height: auto;
+  color: hsla(170, 50, 50, 0.7);
+  font-weight: 600;
+  font-size: clamp(1rem, 1vw + 1rem, 1rem);
+}
+.hero-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: 0.1rem;
+  padding: 13rem 13rem;
+}
+
+.top-hero-container {
+  width: 70%;
+  height: auto;
+  padding: 0.01rem 0.01rem;
+}
+
+.top-hero-container h1 {
+  width: fit-content;
+  height: auto;
+  font-weight: 700;
+  font-size: clamp(2rem, 1vw + 2rem, 2rem);
+  color: hsla(180, 97%, 49%, 0.7);
+  margin-top: 2rem;
+}
+
+.middle-hero-container {
+  width: 70%;
+  height: auto;
+}
+.middle-hero-container p {
+  width: 100%;
+  height: auto;
+  font-size: 3rem 
+  color: hsla(33, 31%, 5%, 0.8);
+  font-weight: 700;
+}
+
+.bottom-hero-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.left-button-hero-container {
+  width: fit-content;
+  height: auto;
+}
+
+.left-button-hero-container button {
+  background-color: hsla(145, 97%, 49%, 0.7);
+  font-weight: 600;
+  color: hsla(345, 97%, 49%, 0.7);
+  border-radius: 0.3rem;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.right-button-hero-container {
+  width: fit-content;
+  height: auto;
+}
+
+
+.right-button-hero-container button{
+  width: fit-content;
+  height: auto;
+  background-color: hsla(45, 97%, 49%, 0.7);
+  font-weight: 600;
+  font-size: 1rem;
+  color: hsla(17, 100%, 100%, 0.7);
+  border: none;
+  outline: none;
+  border-radius: 1rem;
+}
+.middle-header-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 3rem;
+}
+
+.signin-and-signup-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 3rem;
+  padding: 2rem 1rem;
+}
